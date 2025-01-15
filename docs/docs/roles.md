@@ -84,3 +84,4 @@ While most existing ansible roles will work with Ludus, this page contains a tab
 | [ludus_velociraptor_client](https://github.com/fmurer/ludus_velociraptor_client) | Install a Velociraptor Agent on a System in Ludus | [@f_Murer](https://x.com/f_Murer) | Must install from directory |
 | [ludus_velociraptor_server](https://github.com/fmurer/ludus_velociraptor_server) | Install a Velociraptor Server in Ludus | [@f_Murer](https://x.com/f_Murer) | Must install from directory |
 | [bagelByt3s.ludus_adfs](https://github.com/bagelByt3s/ludus_adfs) | Installs an ADFS deployment with optional configurations. | [Beyviel David](https://github.com/bagelByt3s) | Must install from directory |
+| [0xRedpoll.ludus_cobaltstrike_teamserver](https://github.com/0xRedpoll/ludus_cobaltstrike_teamserver) | Install and provision a Cobalt Strike teamserver in Ludus | [@0xRedpoll](https://github.com/0xRedpoll) ||
