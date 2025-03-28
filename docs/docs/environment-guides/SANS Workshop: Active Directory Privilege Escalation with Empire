@@ -40,7 +40,7 @@ Have fun !
 
 ## Deployment
 
-### 1. Add the Windows 2022 template to Ludus
+### 1. Add the Windows 2019 template to Ludus
 
 ```bash
 #terminal-command-local
@@ -48,7 +48,7 @@ git clone https://gitlab.com/badsectorlabs/ludus
 #terminal-command-local
 cd ludus/templates
 #terminal-command-local
-ludus templates add -d win2022-server-x64
+ludus templates add -d win2019-server-x64
 [INFO]  Successfully added template
 #terminal-command-local
 ludus templates build
